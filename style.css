@@ -1,0 +1,211 @@
+/* =======================
+   RESET
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* =======================
+   NAVBAR (DESKTOP)
+======================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #2c3e50;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.username {
+  font-size: 16px;
+}
+
+/* =======================
+   HAMBURGER BUTTON
+======================= */
+.menu-btn {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  position: relative;
+}
+
+/* =======================
+   MOBILE MENU (HIDDEN)
+======================= */
+.mobile-menu {
+  position: absolute;
+  top: 0;
+  right: -290px; /* hidden off screen */
+  width: 250px;
+  height: 100vh;
+  background: black;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+
+  transition: 0.3s ease;
+}
+
+.mobile-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* =======================
+   HERO SECTION (DESKTOP)
+======================= */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  height: 80vh;
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: #3498db;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.hero-image {
+  width: 50%;
+  text-align: center;
+}
+
+.hero img {
+  width: 400px;
+  max-width: 100%;
+}
+
+/* =======================
+   TABLET VIEW (≤768px)
+======================= */
+@media (max-width: 768px) {
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .username {
+    font-size: 14px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text,
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero img {
+    width: 250px;
+    margin-top: 20px;
+  }
+}
+
+/* =======================
+   MOBILE VIEW (≤480px)
+======================= */
+@media (max-width: 480px) {
+
+  /* Hide normal nav links */
+  .nav-links {
+    display: none;
+  }
+
+  /* Show hamburger */
+  .menu-btn {
+    display: block;
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+
+  .username {
+    font-size: 12px;
+  }
+
+  /* HERO */
+  .hero h1 {
+    font-size: 20px;
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+
+  .hero img {
+    width: 200px;
+  }
+}
+
+/* =======================
+   FOCUS FUNCTIONALITY 🔥
+======================= */
+
+/* When button is focused → show menu */
+.menu-btn:focus .mobile-menu {
+  right: 0;
+}
